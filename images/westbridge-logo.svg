@@ -1,0 +1,42 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 120 120"
+     width="120"
+     height="120">
+
+  <!-- Background -->
+  <rect
+    width="120"
+    height="120"
+    rx="24"
+    fill="#1B2940"
+  />
+
+  <!-- Bridge arch -->
+  <path
+    d="M25 72 C25 25, 95 25, 95 72"
+    fill="none"
+    stroke="#69B8A7"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+
+  <!-- Bridge supports -->
+  <path
+    d="M39 59 V84 M81 59 V84"
+    fill="none"
+    stroke="#69B8A7"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+
+  <!-- Bridge base -->
+  <path
+    d="M19 87 H101"
+    fill="none"
+    stroke="#2563EB"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+
+</svg>

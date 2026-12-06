@@ -1,0 +1,77 @@
+/* custom variables */
+:root {
+  /* Background colors */
+  --color-bg-primary: #0b1220;
+  --color-bg-sidebar: #0f172a;
+
+  /* Surface colors */
+  --color-surface: #151f32;
+  --color-surface-elevated: #1b2940;
+
+  /* Brand colors */
+  --color-brand-primary: #2563eb;
+  --color-brand-accent: #69b8a7;
+
+  /* Text colors */
+  --color-text-primary: #f1f5f9;
+  --color-text-muted: #94a3b8;
+
+  /* Border colors */
+  --color-border: #26354b;
+
+  /* Status colors */
+  --color-success: #34d399;
+  --color-warning: #fbbf24;
+  --color-danger: #fb7185;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+.sidebar {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--color-bg-sidebar);
+  border-right: 1px solid var(--color-border);
+  padding: 1.5rem 1.25rem;
+}
+
+.logo {
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+
+.logo img {
+  display: block;
+  width: 3rem;
+  height: 3rem;
+  flex-shrink: 0;
+}
+
+.logo-text h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.logo-text p {
+  margin: 0.25rem 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+}
+
+@media (min-width: 992px) {
+  .sidebar {
+    width: 15rem;
+  }
+}
