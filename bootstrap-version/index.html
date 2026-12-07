@@ -22,18 +22,191 @@
   <body>
     <div class="container-fluid">
       <div class="row">
-        <!--Aside section-->
-        <aside class="col-lg-auto sidebar">
-          <div class="logo d-flex align-items-center">
+        <!--Aside section: display on desktop, and display none on mobile-->
+        <aside class="col-md-auto sidebar d-none d-md-flex flex-column">
+          <div class="logo d-flex align-items-center mb-5">
             <img src="../images/westbridge-logo.svg" alt="logo" />
             <div class="logo-text">
               <h2>Westbridge</h2>
               <p>EDUCATION ANALYTICS</p>
             </div>
           </div>
-          <nav class="nav"></nav>
-          <div class="user"></div>
+
+          <!-- nav section-->
+
+          <nav aria-label="Main navigation">
+            <p class="sidebar-label mb-2">WORKSPACE</p>
+
+            <!--nav links-->
+            <ul class="nav flex-column gap-1">
+              <li class="nav-item">
+                <a class="nav-link sidebar-link active">
+                  <img src="../images/layout-grid.svg" alt="" />
+                  <span>Overview</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link sidebar-link">
+                  <img src="../images/users.svg" alt="" />
+                  <span>Students</span>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="#" class="nav-link sidebar-link">
+                  <img src="../images/file-text.svg" alt="" />
+                  <span>Enrollment</span>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="#" class="nav-link sidebar-link">
+                  <img src="../images/calendar-check.svg" alt="" />
+                  <span>Attendance</span>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="#" class="nav-link sidebar-link">
+                  <img src="../images/chart-column.svg" alt="" />
+                  <span>Reports</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+          <nav class="admin-nav" aria-label="Administration">
+            <p class="sidebar-label mb-2">ADMINISTRATION</p>
+            <ul class="nav flex-column gap-1">
+              <li class="nav-item">
+                <a href="#" class="nav-link sidebar-link">
+                  <img src="../images/settings.svg" alt="" />
+                  <span>Settings</span>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="#" class="nav-link sidebar-link">
+                  <img src="../images/circle-question-mark.svg" alt="" />
+                  <span>Help Center</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <!--user profile-->
+          <div
+            class="sidebar-profile mt-auto d-flex align-items-center gap-1 p-1"
+          >
+            <div
+              class="profile-avatar d-flex justify-content-center align-items-center"
+            >
+              JD
+            </div>
+
+            <div class="profile-info">
+              <h3>Jordan Davis</h3>
+              <p>Institution Director</p>
+            </div>
+            <img
+              src="../images/chevron-right.svg"
+              alt=""
+              class="profile-chevron"
+            />
+          </div>
         </aside>
+
+        <!--main dashboard content-->
+        <main class="col-12 col-md">
+          <!--header that display on the mobile -->
+          <header
+            class="mobile-header d-flex align-items-center justify-content-between d-md-none px-3 px-md-4 py-3"
+          >
+            <!--logo-->
+            <div class="logo d-flex align-items-center">
+              <img src="../images/westbridge-logo.svg" alt="logo" />
+              <div class="logo-text">
+                <h2>Westbridge</h2>
+                <p>EDUCATION ANALYTICS</p>
+              </div>
+            </div>
+            <div class="header-actions d-flex align-items-center gap-2">
+              <button class="header-icon" aria-label="Notifications">
+                <img src="../images/bell-dot.svg" alt="notifications button" />
+              </button>
+              <button class="header-icon" aria-label="Open navigation">
+                <img src="../images/menu.svg" alt="menu" />
+              </button>
+            </div>
+          </header>
+          <!--desktop header-->
+          <header
+            class="desktop-header d-none d-md-flex align-items-center justify-content-between px-4 py-3"
+          >
+            <nav aria-label="Breadcrumb">
+              <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item">
+                  <a href="#">Workspace</a>
+                </li>
+
+                <li class="breadcrumb-item active" aria-current="page">
+                  Overview
+                </li>
+              </ol>
+            </nav>
+
+            <button class="header-icon" aria-label="Notifications">
+              <img src="../images/bell-dot.svg" alt="" />
+            </button>
+          </header>
+
+          <!--dashboard content-->
+          <section
+            class="dashboard-heading d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-4"
+          >
+            <!--Title-->
+            <div class="page-heading">
+              <h1>Dashboard</h1>
+              <p>
+                Monitor enrollment, academic performance and attendance across
+                your institution.
+              </p>
+            </div>
+
+            <!--actions-->
+            <div
+              class="dashboard-actions d-flex flex-wrap align-items-center gap-2"
+            >
+              <button
+                class="period-button d-flex align-items-center gap-2"
+                type="button"
+                aria-label="Academic period: 2026 to 2027"
+              >
+                <img src="../images/calendar-check.svg" alt="" />
+
+                <span>
+                  <span class="period-label">ACADEMIC PERIOD</span>
+                  <span class="period-value">2026 / 27</span>
+                </span>
+
+                <img
+                  class="period-chevron"
+                  src="../images/chevron-down.svg"
+                  alt=""
+                />
+              </button>
+
+              <!-- Export report -->
+              <button
+                class="export-button d-flex align-items-center justify-content-center gap-2"
+                type="button"
+              >
+                <img src="../images/download.svg" alt="" />
+
+                <span>Export report</span>
+              </button>
+            </div>
+          </section>
+        </main>
       </div>
     </div>
 
