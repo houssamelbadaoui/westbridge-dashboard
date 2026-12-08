@@ -206,6 +206,309 @@
               </button>
             </div>
           </section>
+
+          <!-- KPI cards-->
+          <section class="kpi-section">
+            <div class="row g-3">
+              <!--Total students-->
+              <div class="col-12 col-md-6 col-lg-3">
+                <article class="kpi-card h-100">
+                  <div class="kpi-card-top">
+                    <div class="kpi-icon">
+                      <img src="../images/users.svg" alt="" />
+                    </div>
+                    <span class="kpi-trend positive">
+                      <span>+</span> 8.2%
+                    </span>
+                  </div>
+                  <p class="kpi-label">Total Students</p>
+                  <h2 class="kpi-value">12,840</h2>
+                  <p class="kpi-description">VS Last year</p>
+                </article>
+              </div>
+
+              <!-- Success Rate -->
+              <div class="col-12 col-md-6 col-lg-3">
+                <article class="kpi-card h-100">
+                  <div class="kpi-card-top">
+                    <div class="kpi-icon">
+                      <img src="../images/graduation-cap.svg" alt="" />
+                    </div>
+
+                    <span class="kpi-trend positive">
+                      <span>+</span> 2.4%
+                    </span>
+                  </div>
+
+                  <p class="kpi-label">Success Rate</p>
+
+                  <h2 class="kpi-value">87.6%</h2>
+
+                  <p class="kpi-description">VS Last year</p>
+                </article>
+              </div>
+
+              <!-- Average Attendance -->
+              <div class="col-12 col-md-6 col-lg-3">
+                <article class="kpi-card h-100">
+                  <div class="kpi-card-top">
+                    <div class="kpi-icon">
+                      <img src="../images/calendar-check.svg" alt="" />
+                    </div>
+
+                    <span class="kpi-trend positive">
+                      <span>+</span> 1.8%
+                    </span>
+                  </div>
+
+                  <p class="kpi-label">Average Attendance</p>
+
+                  <h2 class="kpi-value">94.2%</h2>
+
+                  <p class="kpi-description">VS Last year</p>
+                </article>
+              </div>
+
+              <!-- Active Alerts -->
+              <div class="col-12 col-md-6 col-lg-3">
+                <article class="kpi-card h-100">
+                  <div class="kpi-card-top">
+                    <div class="kpi-icon alert-icon">
+                      <img src="../images/bell.svg" alt="" />
+                    </div>
+
+                    <span class="kpi-trend warning"> Requires attention </span>
+                  </div>
+
+                  <p class="kpi-label">Active Alerts</p>
+
+                  <h2 class="kpi-value">08</h2>
+
+                  <p class="kpi-description">Require institutional review</p>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section class="analytics-section">
+            <div class="row g-3 align-items-start">
+              <!--chart area-->
+              <div class="col-12 col-xl-8">
+                <div class="row g-3">
+                  <!--Enrollment chart-->
+                  <div class="col-12">
+                    <article class="dashboard-card">
+                      <h2>Student Enrollment</h2>
+                      <p>Enrollment trends throughout the academic year</p>
+
+                      <div class="chart-container">
+                        <img
+                          src="../images/enrollment-chart.svg"
+                          alt="Student enrollment increases chart"
+                          class="img-fluid"
+                        />
+                      </div>
+                    </article>
+                  </div>
+
+                  <!--Attendance chart-->
+                  <div class="col-12 col-lg-6">
+                    <article class="dashboard-card">
+                      <h2>Attendance Overview</h2>
+                      <p>Average attendance by weekday</p>
+
+                      <div class="chart-container">
+                        <img
+                          src="../images/attendance-chart.svg"
+                          alt="Weekly attendance chart"
+                          class="img-fluid"
+                        />
+                      </div>
+                    </article>
+                  </div>
+
+                  <!-- Program performance -->
+                  <div class="col-12 col-lg-6">
+                    <article class="dashboard-card performance-card">
+                      <div class="card-heading">
+                        <div>
+                          <h2>Program Performance</h2>
+                          <p>Success rate by vocational programme</p>
+                        </div>
+
+                        <button class="view-all-button">View all</button>
+                      </div>
+
+                      <div class="table-responsive">
+                        <table class="performance-table">
+                          <thead>
+                            <tr>
+                              <th scope="col">Programme</th>
+                              <th scope="col">Students</th>
+                              <th scope="col">Success rate</th>
+                            </tr>
+                          </thead>
+
+                          <tbody>
+                            <tr>
+                              <td>Software Development</td>
+                              <td>248</td>
+                              <td>
+                                <div class="performance-value">94%</div>
+                                <div class="progress-track">
+                                  <div
+                                    class="progress-fill"
+                                    style="width: 94%"
+                                  ></div>
+                                </div>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td>Business Administration</td>
+                              <td>186</td>
+                              <td>
+                                <div class="performance-value">88%</div>
+                                <div class="progress-track">
+                                  <div
+                                    class="progress-fill"
+                                    style="width: 88%"
+                                  ></div>
+                                </div>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td>Healthcare</td>
+                              <td>215</td>
+                              <td>
+                                <div class="performance-value">82%</div>
+                                <div class="progress-track">
+                                  <div
+                                    class="progress-fill"
+                                    style="width: 82%"
+                                  ></div>
+                                </div>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td>Graphic Design</td>
+                              <td>142</td>
+                              <td>
+                                <div class="performance-value">76%</div>
+                                <div class="progress-track">
+                                  <div
+                                    class="progress-fill warning-fill"
+                                    style="width: 76%"
+                                  ></div>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Notifications -->
+              <div class="col-12 col-xl-4">
+                <article class="dashboard-card notification-card">
+                  <!-- Header -->
+                  <div class="notification-header">
+                    <div>
+                      <h2>Recent Notifications</h2>
+                      <p>Latest institutional updates</p>
+                    </div>
+
+                    <span class="notification-count">3 new</span>
+                  </div>
+
+                  <!-- Notification list -->
+                  <div class="notification-list">
+                    <!-- Notification 1: Warning -->
+                    <div class="notification-item">
+                      <div class="notification-icon warning-notification">
+                        <img
+                          src="../images/triangle-exclamation-point.svg"
+                          alt=""
+                        />
+                      </div>
+
+                      <div class="notification-content">
+                        <div class="notification-title">
+                          <h3>Attendance below target</h3>
+                          <span class="notification-status warning-status"
+                            >HIGH</span
+                          >
+                        </div>
+
+                        <p>
+                          IT Systems · Attendance has fallen below the 90%
+                          target.
+                        </p>
+
+                        <span class="notification-time">15 minutes ago</span>
+                      </div>
+                    </div>
+
+                    <!-- Notification 2: Information -->
+                    <div class="notification-item">
+                      <div class="notification-icon info-notification">
+                        <img src="../images/info.svg" alt="" />
+                      </div>
+
+                      <div class="notification-content">
+                        <div class="notification-title">
+                          <h3>Enrollment data updated</h3>
+                          <span class="notification-status info-status"
+                            >INFO</span
+                          >
+                        </div>
+
+                        <p>
+                          New enrollment figures are available for the current
+                          academic period.
+                        </p>
+
+                        <span class="notification-time">2 hours ago</span>
+                      </div>
+                    </div>
+
+                    <!-- Notification 3: Success -->
+                    <div class="notification-item">
+                      <div class="notification-icon success-notification">
+                        <img src="../images/circle-check.svg" alt="" />
+                      </div>
+
+                      <div class="notification-content">
+                        <div class="notification-title">
+                          <h3>Monthly report completed</h3>
+                          <span class="notification-status success-status"
+                            >SUCCESS</span
+                          >
+                        </div>
+
+                        <p>
+                          The November institutional report is ready to review.
+                        </p>
+
+                        <span class="notification-time">Yesterday</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Footer -->
+                  <div class="notification-footer">
+                    <span>Showing 3 recent updates</span>
+                    <a href="#" class="notification-link">View all &rarr;</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
         </main>
       </div>
     </div>
