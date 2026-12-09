@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Westbridge</title>
+
+    <!-- Inter font -->
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Westbridge theme configuration -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: {
+                primary: "#0B1220",
+                sidebar: "#0F172A",
+              },
+
+              surface: {
+                DEFAULT: "#151F32",
+                elevated: "#1B2940",
+              },
+
+              brand: {
+                primary: "#2563EB",
+                accent: "#69B8A7",
+              },
+
+              text: {
+                primary: "#F1F5F9",
+                muted: "#94A3B8",
+              },
+
+              border: "#26354B",
+
+              status: {
+                success: "#34D399",
+                warning: "#FBBF24",
+                danger: "#FB7185",
+              },
+            },
+
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="min-h-screen bg-background-primary font-sans text-text-primary">
+    <!--Mobile header-->
+    <header
+      class="flex min-h-[4.5rem] items-center justify-between border-b border-border bg-background-sidebar px-3 py-3 md:hidden"
+    >
+      <div class="flex items-center gap-3">
+        <img
+          src="../images/westbridge-logo.svg"
+          alt="logo"
+          class="block h-12 w-12 shrink-0"
+        />
+        <div>
+          <h2 class="m-0 text-xl font-semibold">Westbridge</h2>
+          <p class="mt-1 text-[0.62rem] font-medium text-text-muted">
+            EDUCATION ANALYTICS
+          </p>
+        </div>
+      </div>
+
+      <!--header menu icon and bell icon-->
+      <div class="flex items-center gap-2">
+        <button
+          aria-label="Notifications"
+          class="flex h-10 w-10 items-center justify-center rounded-[0.62rem] border border-transparent bg-transparent p-0 transition-colors hover:border-[rgba(105,184,167,0.25)] hover:bg-[rgba(105,184,167,0.12)]"
+        >
+          <img
+            src="../images/bell-dot.svg"
+            alt="Notification icon"
+            class="h-5 w-5 transition-opacity"
+          />
+        </button>
+
+        <button
+          aria-label="Open navigation"
+          class="flex h-10 w-10 items-center justify-center rounded-[0.62rem] border border-transparent bg-transparent p-0 transition-colors hover:border-[rgba(105,184,167,0.25)] hover:bg-[rgba(105,184,167,0.12)]"
+        >
+          <img
+            src="../images/menu.svg"
+            alt=""
+            class="h-5 w-5 transition-opacity"
+          />
+        </button>
+      </div>
+    </header>
+
+    <!--a flex container for the aside and main content-->
+    <div class="flex min-h-screen">
+      <!--Sidebar visible from md-->
+      <aside
+        class="hidden md:flex md:w-60 md:shrink-0 md:flex-col border-r border-border bg-background-sidebar px-5 py-6"
+      >
+        <!--logo-->
+        <div class="flex items-center gap-3">
+          <img
+            src="../images/westbridge-logo.svg"
+            alt="logo"
+            class="block h-12 w-12 shrink-0"
+          />
+          <div>
+            <h2 class="m-0 text-xl font-semibold tracking-[-0.03em]">
+              Westbridge
+            </h2>
+            <p
+              class="mt-1 text-[0.62rem] font-medium text-text-muted tracking-[0.1em]"
+            >
+              EDUCATION ANALYTICS
+            </p>
+          </div>
+        </div>
+
+        <!--sidebar navigation-->
+        <nav class="mt-12 flex flex-col gap-2" aria-label="Navigation">
+          <p
+            class="mb-2 px-3 text-[0.625rem] font-semibold text-text-muted tracking-[0.12em]"
+          >
+            WORKSPACE
+          </p>
+          <a
+            class="flex items-center gap-3 rounded-md border-r-2 border-brand-accent bg-surface-elevated px-3 py-2.5 text-[0.8125rem] font-medium transition-colors"
+          >
+            <img src="../images/layout-grid.svg" alt="" class="h-4 w-4" />
+            <span>Overview</span>
+          </a>
+
+          <a
+            href=""
+            class="flex items-center gap-3 rounded-md border-r-2 border-transparent px-3 py-2.5 text-[0.8125rem] font-medium text-text-muted transition-colors hover:bg-surface hover:text-text-primary"
+          >
+            <img src="../images/users.svg" alt="" class="h-4 w-4" />
+            <span>Students</span>
+          </a>
+
+          <a
+            href=""
+            class="flex items-center gap-3 rounded-md border-r-2 border-transparent px-3 py-2.5 text-[0.8125rem] font-medium text-text-muted transition-colors hover:bg-surface hover:text-text-primary"
+          >
+            <img src="../images/file-text.svg" alt="" class="h-5 w-5" />
+            <span>Enrollment</span>
+          </a>
+
+          <a
+            href="#"
+            class="flex items-center gap-3 rounded-md border-r-2 border-transparent px-3 py-2.5 text-[0.8125rem] font-medium text-text-muted transition-colors hover:bg-surface hover:text-text-primary"
+          >
+            <img src="../images/calendar-check.svg" alt="" class="h-5 w-5" />
+            <span>Attendance</span>
+          </a>
+
+          <a
+            href="#"
+            class="flex items-center gap-3 rounded-md border-r-2 border-transparent px-3 py-2.5 text-[0.8125rem] font-medium text-text-muted transition-colors hover:bg-surface hover:text-text-primary"
+          >
+            <img src="../images/chart-column.svg" alt="" class="h-5 w-5" />
+            <span>Reports</span>
+          </a>
+        </nav>
+      </aside>
+
+      <!--Main content-->
+      <main class="min-w-0 flex-1"></main>
+    </div>
+  </body>
+</html>
