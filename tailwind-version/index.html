@@ -174,10 +174,628 @@
             <span>Reports</span>
           </a>
         </nav>
+
+        <!--Administration-->
+        <nav class="mt-12" aria-label="Administration">
+          <p
+            class="mb-2 px-3 text-[0.625rem] font-semibold tracking-[0.12em] text-text-muted"
+          >
+            ADMINISTRATION
+          </p>
+          <ul class="flex flex-col gap-1">
+            <li>
+              <a
+                class="flex items-center gap-3 rounded-md border-r-2 border-transparent px-3 py-2.5 text-[0.8125rem] font-medium text-text-muted transition-colors hover:bg-surface hover:text-text-primary"
+              >
+                <img src="../images/settings.svg" alt="" class="h-4 w-4" />
+                <span>Settings</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="flex items-center gap-3 rounded-md border-r-2 border-transparent px-3 py-2.5 text-[0.8125rem] font-medium text-text-muted transition-colors hover:bg-surface hover:text-text-primary"
+              >
+                <img
+                  src="../images/circle-question-mark.svg"
+                  alt=""
+                  class="h-4 w-4"
+                />
+                <span>Help Center</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!--User profile-->
+        <div
+          class="mt-auto flex items-center gap-2 rounded-lg border border-border bg-surface p-2"
+        >
+          <!--avatar-->
+          <div
+            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-surface-elevated text-xs font-semibold text-brand-accent"
+          >
+            JD
+          </div>
+
+          <!--Username-->
+          <div class="min-w-0 flex-1">
+            <h3 class="truncate text-xs font-semibold text-text-primary">
+              Jordan Davis
+            </h3>
+            <p class="mt-0.5 truncate text-[0.625rem] text-text-muted">
+              Institution Director
+            </p>
+          </div>
+          <img
+            src="../images/chevron-right.svg"
+            alt=""
+            class="h-4 w-4 shrink-0"
+          />
+        </div>
       </aside>
 
       <!--Main content-->
-      <main class="min-w-0 flex-1"></main>
+      <main class="min-w-0 flex-1">
+        <!--desktop header-->
+        <header
+          class="hidden min-h-[4.5rem] items-center justify-between border-b border-border px-6 py-3 md:flex"
+        >
+          <ol class="flex items-center gap-2 text-sm">
+            <li
+              class="text-text-muted transition-colors hover:text-brand-accent"
+            >
+              Workspace
+            </li>
+            <li aria-hidden="true" class="text-text-muted">&gt;</li>
+            <li class="font-medium text-text-primary">Overview</li>
+          </ol>
+
+          <button
+            class="flex h-10 w-10 items-center justify-center rounded-[0.62rem] border border-transparent bg-transparent p-0 transition-colors hover:border-[rgba(105,184,167,0.25)] hover:bg-[rgba(105,184,167,0.12)]"
+          >
+            <img src="../images/bell-dot.svg" alt="" class="h-5 w-5" />
+          </button>
+        </header>
+
+        <!--title and CTA-->
+        <section
+          class="flex flex-col gap-6 px-6 py-8 lg:flex-row lg:items-end lg:justify-between"
+        >
+          <div class="max-w-lg">
+            <h1 class="text-3xl font-semibold tracking-tight">Dashboard</h1>
+            <p class="mt-2 text-sm leading-relaxed text-text-muted">
+              Monitor enrollment, academic performance and attendance across
+              your institution.
+            </p>
+          </div>
+          <!--buttons-->
+          <div class="flex items-center gap-2">
+            <button
+              class="flex min-h-11 shrink-0 items-center gap-3 rounded-lg border border-border bg-surface px-3 py-2 text-left transition-colors hover:border-brand-accent"
+            >
+              <img
+                src="../images/calendar-check.svg"
+                alt=""
+                class="h-5 w-5 shrink-0"
+              />
+              <span class="flex flex-col">
+                <span
+                  class="text-[0.56rem] font-semibold tracking-[0.08em] text-text-muted"
+                  >ACADEMIC PERIOD</span
+                >
+                <span class="text-[0.8125rem] font-medium"> 2026 / 27</span>
+              </span>
+              <img
+                src="../images/chevron-down.svg"
+                alt=""
+                class="h-3.5 w-3.5 shrink-0"
+              />
+            </button>
+            <button
+              class="flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-lg border border-brand-primary bg-brand-primary px-4 py-2 text-[0.812rem] font-semibold text-white transition-colors hover:bg-blue-700 active:scale-[0.98]"
+            >
+              <img src="../images/download.svg" alt="" class="w-5 h-5" />
+              <span>Export report</span>
+            </button>
+          </div>
+        </section>
+
+        <!--KPI cards -->
+        <section class="px-6 pb-8">
+          <div class="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
+            <!--first card-->
+            <article
+              class="rounded-xl border border-border bg-surface p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[rgba(105,184,167,0.4)] hover:bg-surface-elevated"
+            >
+              <div class="mb-6 flex items-center justify-between gap-2">
+                <div
+                  class="flex h-10 w-10 items-center justify-center rounded-lg border border-[rgba(105,184,167,0.15)] bg-[rgba(105,184,167,0.1)]"
+                >
+                  <img src="../images/users.svg" alt="" class="h-5 w-5" />
+                </div>
+                <span class="text-[0.6875rem] font-semibold text-status-success"
+                  >+ 8.2%</span
+                >
+              </div>
+
+              <p class="text-[0.8125rem] font-medium text-text-muted">
+                Total Students
+              </p>
+              <h2
+                class="mt-1 text-3xl font-bold leading-tight tracking-tight tabular-nums text-text-primary"
+              >
+                12,840
+              </h2>
+              <p class="mt-1 text-[0.6875rem] leading-relaxed text-text-muted">
+                VS Last year
+              </p>
+            </article>
+
+            <article
+              class="rounded-xl border border-border bg-surface p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[rgba(105,184,167,0.4)] hover:bg-surface-elevated"
+            >
+              <div class="mb-6 flex items-center justify-between gap-2">
+                <div
+                  class="flex h-10 w-10 items-center justify-center rounded-lg border border-[rgba(105,184,167,0.15)] bg-[rgba(105,184,167,0.1)]"
+                >
+                  <img
+                    src="../images/graduation-cap.svg"
+                    alt=""
+                    class="h-5 w-5"
+                  />
+                </div>
+
+                <span
+                  class="text-[0.6875rem] font-semibold text-status-success"
+                >
+                  + 2.4%
+                </span>
+              </div>
+
+              <p class="text-[0.8125rem] font-medium text-text-muted">
+                Success Rate
+              </p>
+
+              <h2
+                class="mt-1 text-3xl font-bold leading-tight tracking-tight tabular-nums text-text-primary"
+              >
+                87.6%
+              </h2>
+
+              <p class="mt-1 text-[0.6875rem] leading-relaxed text-text-muted">
+                VS Last year
+              </p>
+            </article>
+
+            <article
+              class="rounded-xl border border-border bg-surface p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[rgba(105,184,167,0.4)] hover:bg-surface-elevated"
+            >
+              <div class="mb-6 flex items-center justify-between gap-2">
+                <div
+                  class="flex h-10 w-10 items-center justify-center rounded-lg border border-[rgba(105,184,167,0.15)] bg-[rgba(105,184,167,0.1)]"
+                >
+                  <img
+                    src="../images/calendar-check.svg"
+                    alt=""
+                    class="h-5 w-5"
+                  />
+                </div>
+
+                <span
+                  class="text-[0.6875rem] font-semibold text-status-success"
+                >
+                  + 1.8%
+                </span>
+              </div>
+
+              <p class="text-[0.8125rem] font-medium text-text-muted">
+                Average Attendance
+              </p>
+
+              <h2
+                class="mt-1 text-3xl font-bold leading-tight tracking-tight tabular-nums text-text-primary"
+              >
+                94.2%
+              </h2>
+
+              <p class="mt-1 text-[0.6875rem] leading-relaxed text-text-muted">
+                VS Last year
+              </p>
+            </article>
+
+            <article
+              class="rounded-xl border border-border bg-surface p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-status-warning hover:bg-surface-elevated"
+            >
+              <div class="mb-6 flex items-center justify-between gap-2">
+                <div
+                  class="flex h-10 w-10 items-center justify-center rounded-lg border border-[rgba(251,191,36,0.15)] bg-[rgba(251,191,36,0.1)]"
+                >
+                  <img src="../images/bell.svg" alt="" class="h-5 w-5" />
+                </div>
+
+                <span
+                  class="text-[0.6875rem] font-semibold text-status-warning"
+                >
+                  Requires attention
+                </span>
+              </div>
+
+              <p class="text-[0.8125rem] font-medium text-text-muted">
+                Active Alerts
+              </p>
+
+              <h2
+                class="mt-1 text-3xl font-bold leading-tight tracking-tight tabular-nums text-text-primary"
+              >
+                08
+              </h2>
+
+              <p class="mt-1 text-[0.6875rem] leading-relaxed text-text-muted">
+                Require institutional review
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!--analytics section-->
+        <!-- ANALYTICS SECTION -->
+        <section class="px-6 pb-8">
+          <div class="grid grid-cols-1 items-start gap-4 xl:grid-cols-12">
+            <!-- CHART AREA -->
+            <div class="grid grid-cols-1 gap-4 xl:col-span-8">
+              <!-- Enrollment chart -->
+              <article class="rounded-xl border border-border bg-surface p-5">
+                <h2 class="text-base font-semibold text-text-primary">
+                  Student Enrollment
+                </h2>
+
+                <p class="mt-1 text-xs text-text-muted">
+                  Enrollment trends throughout the academic year
+                </p>
+
+                <div class="mt-5">
+                  <img
+                    src="../images/enrollment-chart.svg"
+                    alt="Chart showing student enrollment increasing throughout the academic year"
+                    class="block h-auto w-full"
+                  />
+                </div>
+              </article>
+
+              <!-- Attendance and Performance -->
+              <div class="grid grid-cols-1 gap-4 lg:grid-cols-2">
+                <!-- Attendance chart -->
+                <article
+                  class="min-w-0 rounded-xl border border-border bg-surface p-5"
+                >
+                  <h2 class="text-base font-semibold text-text-primary">
+                    Attendance Overview
+                  </h2>
+
+                  <p class="mt-1 text-xs text-text-muted">
+                    Average attendance by weekday
+                  </p>
+
+                  <div class="mt-5">
+                    <img
+                      src="../images/attendance-chart.svg"
+                      alt="Bar chart showing weekly attendance by weekday"
+                      class="block h-auto w-full"
+                    />
+                  </div>
+                </article>
+
+                <!-- Program performance -->
+                <article
+                  class="min-w-0 rounded-xl border border-border bg-surface p-5"
+                >
+                  <!-- Card heading -->
+                  <div class="flex items-center justify-between gap-3">
+                    <div>
+                      <h2 class="text-base font-semibold text-text-primary">
+                        Program Performance
+                      </h2>
+
+                      <p class="mt-1 text-xs text-text-muted">
+                        Success rate by vocational programme
+                      </p>
+                    </div>
+
+                    <button
+                      type="button"
+                      class="shrink-0 text-xs font-semibold text-brand-accent transition-colors hover:text-text-primary"
+                    >
+                      View all
+                    </button>
+                  </div>
+
+                  <!-- Responsive table -->
+                  <div class="mt-5 overflow-x-auto">
+                    <table
+                      class="w-full min-w-[380px] border-collapse text-left text-xs"
+                    >
+                      <thead>
+                        <tr
+                          class="border-b border-border text-[0.6875rem] font-semibold text-text-muted"
+                        >
+                          <th scope="col" class="pb-3 pr-3">Programme</th>
+                          <th scope="col" class="pb-3 pr-3">Students</th>
+                          <th scope="col" class="pb-3">Success rate</th>
+                        </tr>
+                      </thead>
+
+                      <tbody class="divide-y divide-border">
+                        <!-- Software Development -->
+                        <tr>
+                          <td class="py-4 pr-3 font-medium text-text-primary">
+                            Software Development
+                          </td>
+
+                          <td class="py-4 pr-3 text-text-muted">248</td>
+
+                          <td class="py-4">
+                            <div
+                              class="font-semibold tabular-nums text-text-primary"
+                            >
+                              94%
+                            </div>
+
+                            <div
+                              class="mt-2 h-1.5 overflow-hidden rounded-full bg-surface-elevated"
+                            >
+                              <div
+                                class="h-full w-[94%] rounded-full bg-brand-accent"
+                              ></div>
+                            </div>
+                          </td>
+                        </tr>
+
+                        <!-- Business Administration -->
+                        <tr>
+                          <td class="py-4 pr-3 font-medium text-text-primary">
+                            Business Administration
+                          </td>
+
+                          <td class="py-4 pr-3 text-text-muted">186</td>
+
+                          <td class="py-4">
+                            <div
+                              class="font-semibold tabular-nums text-text-primary"
+                            >
+                              88%
+                            </div>
+
+                            <div
+                              class="mt-2 h-1.5 overflow-hidden rounded-full bg-surface-elevated"
+                            >
+                              <div
+                                class="h-full w-[88%] rounded-full bg-brand-accent"
+                              ></div>
+                            </div>
+                          </td>
+                        </tr>
+
+                        <!-- Healthcare -->
+                        <tr>
+                          <td class="py-4 pr-3 font-medium text-text-primary">
+                            Healthcare
+                          </td>
+
+                          <td class="py-4 pr-3 text-text-muted">215</td>
+
+                          <td class="py-4">
+                            <div
+                              class="font-semibold tabular-nums text-text-primary"
+                            >
+                              82%
+                            </div>
+
+                            <div
+                              class="mt-2 h-1.5 overflow-hidden rounded-full bg-surface-elevated"
+                            >
+                              <div
+                                class="h-full w-[82%] rounded-full bg-brand-accent"
+                              ></div>
+                            </div>
+                          </td>
+                        </tr>
+
+                        <!-- Graphic Design -->
+                        <tr>
+                          <td class="py-4 pr-3 font-medium text-text-primary">
+                            Graphic Design
+                          </td>
+
+                          <td class="py-4 pr-3 text-text-muted">142</td>
+
+                          <td class="py-4">
+                            <div
+                              class="font-semibold tabular-nums text-text-primary"
+                            >
+                              76%
+                            </div>
+
+                            <div
+                              class="mt-2 h-1.5 overflow-hidden rounded-full bg-surface-elevated"
+                            >
+                              <div
+                                class="h-full w-[76%] rounded-full bg-status-warning"
+                              ></div>
+                            </div>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- NOTIFICATIONS -->
+            <div class="min-w-0 xl:col-span-4">
+              <article class="rounded-xl border border-border bg-surface p-5">
+                <!-- Notification header -->
+                <div class="flex items-center justify-between gap-3">
+                  <div>
+                    <h2 class="text-base font-semibold text-text-primary">
+                      Recent Notifications
+                    </h2>
+
+                    <p class="mt-1 text-xs text-text-muted">
+                      Latest institutional updates
+                    </p>
+                  </div>
+
+                  <span
+                    class="shrink-0 rounded-full bg-brand-primary/10 px-2.5 py-1 text-[0.625rem] font-semibold text-blue-400"
+                  >
+                    3 new
+                  </span>
+                </div>
+
+                <!-- Notification list -->
+                <div class="mt-5 divide-y divide-border">
+                  <!-- Notification 1: Warning -->
+                  <div class="flex gap-3 py-4 first:pt-0">
+                    <div
+                      class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[rgba(251,191,36,0.15)] bg-[rgba(251,191,36,0.1)]"
+                    >
+                      <img
+                        src="../images/triangle-exclamation-point.svg"
+                        alt=""
+                        class="h-4 w-4"
+                      />
+                    </div>
+
+                    <div class="min-w-0 flex-1">
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-2"
+                      >
+                        <h3
+                          class="text-[0.8125rem] font-semibold text-text-primary"
+                        >
+                          Attendance below target
+                        </h3>
+
+                        <span
+                          class="text-[0.5625rem] font-bold tracking-wider text-status-warning"
+                        >
+                          HIGH
+                        </span>
+                      </div>
+
+                      <p
+                        class="mt-1 text-[0.6875rem] leading-relaxed text-text-muted"
+                      >
+                        IT Systems · Attendance has fallen below the 90% target.
+                      </p>
+
+                      <span class="mt-2 block text-[0.625rem] text-text-muted">
+                        15 minutes ago
+                      </span>
+                    </div>
+                  </div>
+
+                  <!-- Notification 2: Information -->
+                  <div class="flex gap-3 py-4">
+                    <div
+                      class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[rgba(37,99,235,0.15)] bg-[rgba(105,184,167,0.1)]"
+                    >
+                      <img src="../images/info.svg" alt="" class="h-4 w-4" />
+                    </div>
+
+                    <div class="min-w-0 flex-1">
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-2"
+                      >
+                        <h3
+                          class="text-[0.8125rem] font-semibold text-text-primary"
+                        >
+                          Enrollment data updated
+                        </h3>
+
+                        <span
+                          class="text-[0.5625rem] font-bold tracking-wider text-blue-400"
+                        >
+                          INFO
+                        </span>
+                      </div>
+
+                      <p
+                        class="mt-1 text-[0.6875rem] leading-relaxed text-text-muted"
+                      >
+                        New enrollment figures are available for the current
+                        academic period.
+                      </p>
+
+                      <span class="mt-2 block text-[0.625rem] text-text-muted">
+                        2 hours ago
+                      </span>
+                    </div>
+                  </div>
+
+                  <!-- Notification 3: Success -->
+                  <div class="flex gap-3 py-4 last:pb-0">
+                    <div
+                      class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[rgba(52,211,153,0.15)] bg-[rgba(52,211,153,0.1)]"
+                    >
+                      <img
+                        src="../images/circle-check.svg"
+                        alt=""
+                        class="h-4 w-4"
+                      />
+                    </div>
+
+                    <div class="min-w-0 flex-1">
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-2"
+                      >
+                        <h3
+                          class="text-[0.8125rem] font-semibold text-text-primary"
+                        >
+                          Monthly report completed
+                        </h3>
+
+                        <span
+                          class="text-[0.5625rem] font-bold tracking-wider text-status-success"
+                        >
+                          SUCCESS
+                        </span>
+                      </div>
+
+                      <p
+                        class="mt-1 text-[0.6875rem] leading-relaxed text-text-muted"
+                      >
+                        The November institutional report is ready to review.
+                      </p>
+
+                      <span class="mt-2 block text-[0.625rem] text-text-muted">
+                        Yesterday
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Notification footer -->
+                <div
+                  class="mt-4 flex items-center justify-between gap-2 border-t border-border pt-4"
+                >
+                  <span class="text-[0.625rem] text-text-muted">
+                    Showing 3 recent updates
+                  </span>
+
+                  <a
+                    href="#"
+                    class="text-[0.6875rem] font-semibold text-brand-accent transition-colors hover:text-text-primary"
+                  >
+                    View all &rarr;
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
     </div>
   </body>
 </html>

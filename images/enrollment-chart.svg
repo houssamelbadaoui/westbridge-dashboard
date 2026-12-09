@@ -32,30 +32,39 @@
     <!-- Shaded area -->
     <polygon
         points="50,180 137,150 224,160 311,120 398,125 485,75 570,45 570,180"
-        fill="#69B8A7"
-        fill-opacity="0.08"
+        fill="#2563EB"
+        fill-opacity="0.10"
     />
 
     <!-- Trend line -->
     <polyline
         points="50,180 137,150 224,160 311,120 398,125 485,75 570,45"
         fill="none"
-        stroke="#69B8A7"
+        stroke="#2563EB"
         stroke-width="3"
         stroke-linecap="round"
         stroke-linejoin="round"
     />
 
     <!-- Data points -->
-    <g fill="#69B8A7">
+    <g fill="#2563EB">
         <circle cx="50" cy="180" r="4"/>
         <circle cx="137" cy="150" r="4"/>
         <circle cx="224" cy="160" r="4"/>
         <circle cx="311" cy="120" r="4"/>
         <circle cx="398" cy="125" r="4"/>
         <circle cx="485" cy="75" r="4"/>
-        <circle cx="570" cy="45" r="5"/>
     </g>
+
+    <!-- Highlight latest data point -->
+    <circle
+        cx="570"
+        cy="45"
+        r="5"
+        fill="#69B8A7"
+        stroke="#151F32"
+        stroke-width="2"
+    />
 
     <!-- X-axis labels -->
     <g

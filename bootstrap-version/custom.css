@@ -371,6 +371,9 @@ body {
   background-color: var(--color-surface-elevated);
 }
 
+.kpi-card.alert:hover {
+  border-color: var(--color-warning);
+}
 /* the icon and trend */
 .kpi-card-top {
   display: flex;
